@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50 min-h-screen;
+  }
+}
+
+@layer components {
+  .note-card {
+    @apply bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100;
+  }
+  
+  .note-card:hover {
+    @apply transform -translate-y-1;
+  }
+  
+  .category-btn {
+    @apply w-full text-left px-4 py-3 rounded-lg transition-all duration-200 font-medium;
+  }
+  
+  .category-btn-active {
+    @apply bg-gradient-to-r from-blue-500 to-indigo-600 text-white shadow-lg;
+  }
+  
+  .category-btn-inactive {
+    @apply text-gray-700 hover:bg-gray-100;
+  }
+}
+
